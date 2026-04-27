@@ -1,4 +1,5 @@
 # qseek-demo
+<<<<<<< HEAD
 
 Full-stack demo for RSSI anomaly analysis with a React frontend and FastAPI backend.
 
@@ -26,3 +27,6 @@ npm run dev
 ```
 
 Frontend expects backend on `http://127.0.0.1:8000`.
+=======
+Quantum Signal Analyser
+>>>>>>> 2aadb379649923f34d2d1f07203f449e525f2ab3
